@@ -1,0 +1,6 @@
+{
+  "redirects": {
+    "confirm": "https://YOUR-DOMAIN/success/",
+    "reset":   "https://YOUR-DOMAIN/reset-page/"
+  }
+}
